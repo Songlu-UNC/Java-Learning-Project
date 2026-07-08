@@ -29,6 +29,8 @@ From the repo root:
 cd exercises/week-01
 javac HelloWorld.java
 java HelloWorld
+javac AboutMe.java
+java AboutMe
 ```
 
 ## First Mini-Projects To Build

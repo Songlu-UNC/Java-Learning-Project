@@ -7,11 +7,14 @@ Focus: getting comfortable compiling and running small Java programs.
 ```sh
 javac HelloWorld.java
 java HelloWorld
+
+javac AboutMe.java
+java AboutMe
 ```
 
 ## Try Next
 
-- Print your name.
-- Print the result of a simple calculation.
-- Add a variable and print it.
-- Create a second file called `AboutMe.java`.
+- Change the values in `AboutMe.java` to match you.
+- Add a `String` variable for your favorite hobby.
+- Add two more numbers and print their sum.
+- Try changing `int age` to a different number.
